@@ -154,9 +154,11 @@ A continuación, se incluyen las imágenes que proporcionaste integradas en la w
 ![Diagrama de Clases Diseño de Software](https://github.com/user-attachments/assets/668726ca-7ae4-4d5e-9dc9-6aa0cfcf140d)
 
 🧱 8.2 Diagrama de Componentes
+
 ![Diagrama de componetes Diseño de Software](https://github.com/user-attachments/assets/5e3eda94-7118-4d25-89ad-81360ac204a6)
 
 🌐 8.3 Diagrama de Contexto
+
 ![Context Diagram Template](https://github.com/user-attachments/assets/183af1f2-d57f-4db5-8e3d-861f15d38c61)
 
 📂 9. Modelo de Datos (Resumen)
